@@ -4,9 +4,11 @@ on: [push]
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: pmrunner
     steps:
-    
+    - name: Checkout Git Repository
+      uses: actions/checkout@v4  
+      
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
