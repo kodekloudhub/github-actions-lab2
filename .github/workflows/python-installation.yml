@@ -8,6 +8,8 @@ jobs:
     steps:
     - name: Checkout Git Repository
       uses: actions/checkout@v4  
+    - name: check current directory
+      run: pwd
       
     - name: Set up Python
       uses: actions/setup-python@v5
