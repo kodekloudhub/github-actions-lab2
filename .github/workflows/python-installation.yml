@@ -11,8 +11,6 @@ jobs:
     - name: check current directory
       run: pwd
       
-    - name: Set up Python
-      uses: actions/setup-python@v5
-      with:
-        python-version: 3.10
+    - name: Set up Nginx
+      run: cp index.html /var/www/html/
         
