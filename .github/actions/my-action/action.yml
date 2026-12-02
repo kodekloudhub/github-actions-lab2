@@ -1,0 +1,17 @@
+name: My Own Action
+description: This is my first custom action
+
+runs:
+  using: composite
+  steps:
+    - name: Print Message
+      shell: bash
+      run: echo "Hello, this is my own action"
+
+    - name: Show Current Directory
+      shell: bash
+      run: pwd
+
+    - name: Show Files
+      shell: bash
+      run: ls -la
