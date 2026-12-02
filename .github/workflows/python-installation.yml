@@ -4,7 +4,7 @@ on: [push]
 
 jobs:
   build:
-    runs-on: pmrunner
+    runs-on: self-hosted
     steps:
     - name: Checkout Git Repository
       uses: actions/checkout@v4  
