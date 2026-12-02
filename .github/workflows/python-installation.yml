@@ -9,7 +9,7 @@ jobs:
     - name: Checkout Git Repository
       uses: actions/checkout@v4  
     - name: check current directory
-      run: pwd
+      uses: ./.github/actions/my-action
       
     - name: Set up Nginx
       run: cp index.html /var/www/html/
