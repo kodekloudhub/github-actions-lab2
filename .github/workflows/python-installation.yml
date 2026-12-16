@@ -1,6 +1,8 @@
 name: Installing Python
 
-on: [push]
+on: 
+ pull_request: 
+  types: opened
 
 jobs:
   build:
